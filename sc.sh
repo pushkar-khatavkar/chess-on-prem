@@ -88,3 +88,13 @@ echo "1. To apply the new Docker permissions, run: newgrp docker"
 echo "2. To apply the new NPM/Node variables to your terminal, run: source ~/.bashrc"
 echo "################################################################################"
 
+
+Copy-paste isn't working because **Guest Additions isn't installed inside the redhat VM**. Your VirtualBox settings are already correct: clipboard and drag-and-drop are both set to bidirectional. But VirtualBox reports `GuestAdditionsRunLevel=0` and no Guest Additions version, so nothing inside the VM is there to receive the clipboard.
+
+
+   # sudo dnf install -y gcc make perl kernel-devel-$(uname -r) kernel-headers bzip2 elfutils-libelf-devel
+
+   # sudo mkdir -p /mnt/cdrom
+   # sudo mount /dev/cdrom /mnt/cdrom
+   # sudo /mnt/cdrom/VBoxLinuxAdditions.run
+
