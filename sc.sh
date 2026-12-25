@@ -80,6 +80,8 @@ npm -v
 
 sudo dnf install git -y
 
+sudo dnf install -y libatomic
+
 
 echo ""
 echo "################################################################################"
