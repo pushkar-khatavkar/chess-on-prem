@@ -60,7 +60,7 @@ echo "========================================="
 echo "       INSTALLING NODE.JS & NPM          "
 echo "========================================="
 # Install NVM
-curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.7/install.sh | bash
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.42.0/install.sh | bash
 
 # Load NVM directly in the script so we can use it immediately
 export NVM_DIR="$HOME/.nvm"
@@ -89,7 +89,7 @@ echo "2. To apply the new NPM/Node variables to your terminal, run: source ~/.ba
 echo "################################################################################"
 
 
-Copy-paste isn't working because **Guest Additions isn't installed inside the redhat VM**. Your VirtualBox settings are already correct: clipboard and drag-and-drop are both set to bidirectional. But VirtualBox reports `GuestAdditionsRunLevel=0` and no Guest Additions version, so nothing inside the VM is there to receive the clipboard.
+#Copy-paste isn't working because **Guest Additions isn't installed inside the redhat VM**. Your VirtualBox settings are already correct: clipboard and drag-and-drop are both set to bidirectional. But VirtualBox reports `GuestAdditionsRunLevel=0` and no Guest Additions version, so nothing inside the VM is there to receive the clipboard.
 
 
    # sudo dnf install -y gcc make perl kernel-devel-$(uname -r) kernel-headers bzip2 elfutils-libelf-devel
