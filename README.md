@@ -50,7 +50,7 @@ This repo includes a `docker-compose.yml` that starts:
 
 ### Start
 ```bash
-docker compose up --build
+docker-compose up --build
 ```
 
 Open: `http://localhost:5173`
