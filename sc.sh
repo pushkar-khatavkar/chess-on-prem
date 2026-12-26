@@ -69,6 +69,10 @@ export NVM_DIR="$HOME/.nvm"
 # Install the latest LTS version of Node.js (which includes npm)
 nvm install --lts
 
+sudo dnf install git -y
+
+sudo dnf install -y libatomic
+
 echo "========================================="
 echo "       INSTALLATION COMPLETE!            "
 echo "========================================="
@@ -78,9 +82,7 @@ docker buildx version
 node -v
 npm -v
 
-sudo dnf install git -y
 
-sudo dnf install -y libatomic
 
 
 echo ""
